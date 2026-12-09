@@ -82,7 +82,7 @@ permalink: /people
 <div id="phd-panel" class="people-panel hidden">
   <h2>Ph.D. Students</h2>
   <div class="card-grid">
-    <a href="https://abhijit85.github.io/" target="_blank" class="person-link">
+    <a href="https://abhijitchakraborty.com/" target="_blank" class="person-link">
       <div class="person-card">
         <img src="{{ 'images/people/abhi_chakraborty.jpeg' | relative_url }}" alt="Abhi Chakraborty">
         <p>Abhi Chakraborty</p>
